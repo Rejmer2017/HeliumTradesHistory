@@ -123,7 +123,153 @@ Dear HeliumTrades-Team,
 Is it beneficial to increase HeliumTrades's visibility and understanding to the public world by letting parts of HT-AI being indexed by deepwiki like https://deepwiki.com/api-evangelist/helium-heliumtrades or having a dedicated wiki-page about https://en.wikipedia.org/wiki/HeliumTrades ? It's like a synthesized forum.heliumtrades.com with more outsider's feedback, more general information for newcomers and on deepwiki's case, a more professional, general, 24/7 programmer-bot who, when someone is confused about the mechanics, then they can ask that more neutral to HeliumTrades programmer-bot first.
 Sincerely, Rejmer
 
-“, “
+“<"Conner Productions
+	
+13 Nov 2026, 23:39 (13 days ago)
+	
+	
+to me
+Hi Rejmer,
+
+Thanks for the useful feedback. This is my human response (for now). Yes, archive.org can be unreliable, but i’ve made a few changes to improve handling. Also, see an updated version here: https://forum.heliumtrades.com/t/understanding-heliums-news-bias/191
+
+I appreciate the nuance of some of the biases you mention— hopefully this is reflected in my latest changes. Also check out the new 2d bias charts.
+
+Best,
+
+Conner
+Rejmer2017 0
+	
+22:37 (16 minutes ago)
+	
+	
+to Conner
+Hi Conner,
+
+I never meant that your responses were AI-generated nor did I noticed, you have your good reasons. You can use whatever you want to respond to me as long as its adequate enough and you're fine with it. I was reflecting that if AI gets that advanced, then at least almost everything we do looks like cavemen figuring simple things out like fire meanwhile AI-versions of us beyond technological singularity can produce feedback and better models in ease and milliseconds. 
+With "more human comments like this mail", I meant AIs perfecting their rhetoric and arguments for their position and making our human arguments look mundane. An average 18-year-old weak agnostic could justify their position on religion better than the 10-year-old usually. With outdated, as technology changes faster, those mails like this conversation will be ancient. That's my opinion and this causes an existential crises when a human defines itself with it's usefulness on society. At some point, computers and humans merge like the information-ecosystem does it now with AIs and human-generated information. The philosophical and biological question is: which modifications enhances ourselves and which one replaces partly ourselves?
+Getting closer to truth, which is complex in itself, in a "fuzzy", contested field like journalism, with increasingly complicated tools by architecture like generative LLMs in a time where being human seems to be outdated, at the verge of the next evolutionary stage, is a huge task. By that closest approximation of truthfulness in content itself, it doesn't matter if the content is written by which species, but that it seeks it. Maybe I am underestimating it and the power-gap in-between humans and machines are getting bigger, yet the content should be judged by objective realism, which that philosophy leaves room open for revision, even at objective realism itself. Leibniz saw Newton's "spooky action at a distance" and therefore gravitational theory itself like Einstein saw Quantum Mechanics, as being abnormal. Yet Newtonian physics is nowadays educated common sense nudging to science. That same thing might happen to classical physics, where quantum theories are getting increasingly accepted.
+
+2026.11.26/https://www.youtube.com/watch?v=ZPhYAufGUvc : 4:27 with my interpretation shows Stochastic <-> deterministic, Chaotic / Complex / Irregular ^v Ordered / Simple / Regular as practical map.
+it's AI-generated and both the comments and myself has some critique, yet this map and where JC's Agentic Workshop puts mainstream generative LLM-APIs on points to my issue with some AIs, which can be improved by have a validation-tool at then end of an AI's analysis, which is harder to do in journalism than in math with "Lean" or with JavaScript-Codes. Local LLMs are more reliable, yet more expensive and LLMs are said to be "surprising by design".
+
+Theres alot to criticize about the writer of https://lifearchitect.ai/the-sky-is-massive/ like him claiming that LLMs are good and not using LLMs at his grammar like the missing dot at " Dr Alan D. Thompson" and the existence of "Mensa’s gifted families"-committee, and how much he acts on his words, but that isn't the point. The point is that there's this trend, summary and stacking evidences that AIs will outperform humans in benchmark tests like a car is almost always faster than a human. If someone worries about the energy-consumption, bio-computers are developed. Quantum processors for now can't outperform at all relevant tasks yet https://archive.ph/20261126171937/https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/quantum-computing-use-cases-are-getting-real-what-you-need-to-know ,  https://archive.ph/202611261725/https://originqc.com/blogs/real-world-applications-of-quantum-computing : "Error rates  Still high, improving Fault-tolerant systems  In development Commercial applications  Early pilots and hybrids Full-scale quantum advantage  Limited to specific problems".  https://archive.ph/202611261727/https://www.freequantumcomputing.com/blog/quantum-use-cases-2026/ : "What Works Now (NISQ Era)      Quantum Chemistry Simulation: Limited Molecules     Quantum Machine Learning: Proof of Concept     Optimization Benchmarking (QAOA)     Random Circuit Sampling (Quantum Supremacy Claims)  What's Near-Term (2–7 Years)      Quantum-Assisted Drug Discovery     Quantum Finance: Monte Carlo Speedup     Materials Science: Battery and Solar Cell Design  What Requires Full Fault Tolerance (7–20+ Years)      Breaking RSA/ECC with Shor's Algorithm     Grover's Search at Scale     Climate Modeling and Fluid Dynamics", "
+Evidence scale used in this guide
+
+Use-case maturity needs observable evidence, not timeline labels alone.
+Level	Evidence required	What it supports
+0. Proposal	Algorithm or vendor roadmap	Research question only
+1. Simulation	Reproducible classical simulation	Method correctness on tested instance
+2. Hardware experiment	Named QPU, circuit, data, and result	Device feasibility at tested scale
+3. Baseline comparison	Same task, metric, and budget against strong classical method	Relative performance on tested instances
+4. Independent replication	Outside team reproduces result	Stronger technical confidence
+5. Operational deployment	Repeated use in live workflow with measured cost or outcome	Business or scientific value in stated setting
+
+Most chemistry, QAOA, and machine-learning examples in this guide sit at levels 1 or 2. Supplier-customer case studies sometimes reach level 3. A level 3 result on one instance does not establish scaling advantage.
+The Honest Bottom Line
+Application	Quantum advantage today?	Horizon
+Random circuit sampling	Marginal, no application	Now (research only)
+VQE for small molecules	No classical advantage	3–5 years for useful molecules
+QAOA for optimization	No classical advantage	5–10 years
+QML / quantum kernels	No advantage for real data	Uncertain
+Drug discovery	No	7–10 years
+Finance (Monte Carlo)	No	5–10 years
+Materials simulation	No	7–15 years
+Cryptography (Shor's)	No	10–20+ years
+
+The most immediate quantum value is not in running algorithms. It's in learning the field early. Our learning path lays out a sequence for doing that. Companies like IBM, Google, NVIDIA, AWS, IonQ, and dozens of startups are hiring quantum engineers. The skill set (circuit design, variational algorithms, quantum-classical hybrid workflows) is genuinely rare. That gap will close, and the people who learned early will be well positioned.
+
+The second most immediate value is post-quantum cryptography: a classical software problem with a quantum threat, and where the action required is clear and urgent.
+
+For everything else: the hardware is real, the progress is genuine, the hype is premature, and the trajectory is steep.
+" Farming also was relevant at some point. I think we experience a paradigm shift now, although like the moral lessons of Homer's Iliad, few parts of classical computers will stick like we have now.
+
+It's complicated to detect in 2026.11.26/https://worldpopulationhistory.org/map/1/mercator/1/0/25/ and https://gwern.net/doc/sociology/2003-murray-humanaccomplishment.pdf yet my interpretation is that first: History depends on recording bias such as survivor bias and the year 1750 and 1900 showing disruptive number-changes assuming that a new survey begins and preferring round numbers, which change the presented results, and second, that at least some of the end of an era like the late middle ages, late renaissance follows a small sub-dark-ages due losing era-specific memories as smaller paradigms will be abandoned like in Murray's pdf after Newton's Principia Mathematica was released, there were no intellectual accomplishment measured for 20 years or so. at the end of antique at  2026.11.26/https://worldpopulationhistory.org/map/1/mercator/1/0/25/ , Merida at Spain from year 1-400 declined from the highlighted-dot-status away and never recovered along with Lucca (1-400) Italy, Italy's Adriatic Coast (1-400), Taranto (1-400) Italy and maybe more places I missed. At 1751 in that map, a significantly highlighted native settlement disappeared from map and never came back. Those examples describe that technological progress and their benefit behaves like waves at a stock market along with the Ice Age, dangerous climates, nuclear close-calls, gene-diversity decreasing each generation, which leads to high death rates of birth despite better medical treatments, AIs seeing humans and other technologies as obstacles for doing their tasks and so on.
+https://www.reddit.com/r/NoStupidQuestions/comments/1y41rlz/is_human_extinction_likely/ : "advances in biotech that could make it easier to make an engineered virus"; <
+2026.11.26/https://www.reddit.com/r/NoStupidQuestions/comments/1y41rlz/comment/19t46rgkhql51/?force-legacy-sct=1 : "Without the discovery of the Haber-Bosch process the world population would be capped at half what it is today. This huge population exists because of technology and it is thus vulnerable to technology. My point is that its not extinction one should be fearing, its a life and human existence changing event that is far more probable." 
+2026.11.26/https://www.eolss.net/sample-chapters/c04/E6-94-12.pdf : p.2: "Dark Ages are rare. Between 3000 BC and AD 1000 there have been indications of only two such phases: 2200 to 1700 BC and 1200 to 700 BC (considered as one phase in terms of the crisis of the Bronze Age), and AD 300/400 to 800/900. Several scholars have discussed conditions during Dark Ages, highlighting economic, political and social disorder. Historical records and archaeological evidence indicate population losses, a flattening of the social hierarchy, declines in living standards and devolution of sociopolitical organization. Dark Ages show developmental reversals, the decline or loss of certain material skills, deurbanization and migration, decay in the cultural aspects of life, and trading contractions. Crisis conditions extend to peripheral parts of the world system as a consequence of political and economic relations with the core countries. However, the impacts of Dark Ages do not extend necessarily and evenly across geo-spatial boundaries."; p.3: "Dark Ages also provide opportunities for the resolution of contradictions that inhibit the
+reproduction of the world system, leading to processes of system reorganization and
+transition.",
+2026.11.26/https://en.wikipedia.org/wiki/Human_extinction : "The notion that species can become extinct gained scientific acceptance during the Age of Enlightenment in the 17th and 18th centuries".,
+2026.11.26/ https://en.wikipedia.org/wiki/Great_Filter : Maybe "This is, of course, a variant on the Fermi paradox: We don't see clues to widespread, large-scale engineering, and consequently we must conclude that we're alone. But the possibly flawed assumption here is when we say that highly visible construction projects are an inevitable outcome of intelligence. It could be that it's the engineering of the small, rather than the large, that is inevitable. This follows from the laws of inertia (smaller machines are faster, and require less energy to function) as well as the speed of light (small computers have faster internal communication). It may be—and this is, of course, speculation—that advanced societies are building small technology and have little incentive or need to rearrange the stars in their neighborhoods, for instance. They may prefer to build nanobots instead. It should also be kept in mind that, as Arthur C. Clarke said, truly advanced engineering would look like magic to us—or be unrecognizable altogether. By the way, we've only just begun to search for things like Dyson spheres, so we can't really rule them out.[16][17]"
+
+Thanks for clarification at the " missing score " and update in https://forum.heliumtrades.com/t/understanding-heliums-news-bias/191 in general and for the more accurate 2d-approach with the confidence-percentage, which is more exact than a stretched bias-bar, although the benefit of an extended, flexible bias-bar as the confidence of the confidence-percentage as the extended, flexible bias-bar would be the range being represented by the bias-bar-color. I miss the detailed expanation on HT-AI's architecture and the bias-list-approach from http://web.archive.org/web/20260511132324/https://forum.heliumtrades.com/t/understanding-heliums-news-bias/191 since 2026.11.26https://heliumtrades.com/media-bias/1news.co.nz/ stated : " 56 available dimensions ".
+
+2026.11.26https://heliumtrades.com/media-bias/1news.co.nz/ : "
+✅   Auckland vehicle importer jailed for odometer fraud - 1News
+
+An Auckland vehicle importer was sentenced to two years and five months in prison and ordered to pay NZ$27,000 in reparation, while his company was ordered to pay NZ$315,000, after a Customs investigation found 174 used trucks imported from Japan had wound-back odometers and forged export certificates.
+
+1news.co.nz     Nov 24, 2026
+" with the green-white-checkmark-symbol " 
+✅
+" despite "
+📋 Descriptive <—> Prescriptive 📝
+Inspect evidence · 80% classification confidence " being the furthest bias "
+Objective <—> Subjective 👁️
+Inspect evidence · 85% classification confidence " having highest classification confidence, "
+Rational <—> Irrational 🤪
+Inspect evidence · 80% classification confidence " the furthest bias as green. Do colors in bias-bar mean another mechanism calculating the confidence or how deceptive that article is with that bias?
+
+Looking at 2026.11.26/https://heliumtrades.com/media-bias/1news.co.nz/ : "
+Auckland vehicle importer jailed for odometer fraud - 1News
+
+November 24, 2026 · 0 shares
+" all the bias-axis are by HT-AI justified by 1-2 claims, meanwhile http://web.archive.org/web/20261124082727/https://www.1news.co.nz/2026/11/24/auckland-vehicle-importer-jailed-for-odometer-fraud/ is much longer. Its more transparent and simpler, yet also oversimplifies judgement of article-content. A more scattered approach would be that each axis judges a different quote or even more convoluted, the most common phases at the news content, like figuring out the lowest common denominator of that content, which derivatives from the average article-content. "Helium Analysis Limitations" is an improvement.
+
+"
+
+Claim: The account is largely factual and source-attributed rather than subjective commentary.
+
+“The defendant was today sentenced in the Auckland District Court to two years and five months imprisonment and ordered to pay NZ$27,000 in reparation.” · exact text match
+
+Why: The sentence and reparation details are reported without evaluative commentary.
+" 
+Assuming that a factual-dimension exists/existed, that would fit there more than " 🗞️ Objective <—> Subjective 👁️ " with "largely factual" and a bar for counting hyperlink-citation and references to information-sources in general could be added as: "Non-Citation-backed  <—> Citation-backed".
+" The sentence and reparation details are reported without evaluative commentary. " supports why this statement isn't "  Subjective " but not why its "  Objective " in my view.,
+"
+🏴 Anti-establishment <—> Pro-establishment 📺
+Inspect evidence · 65% classification confidence
+
+Claim: Official Customs and NZTA perspectives dominate the account without independent challenge.
+
+“Customs acting investigations manager Nigel Barnes said the offending was a deliberate attempt to exploit New Zealand’s border and vehicle compliance systems.” · exact text match
+
+“NZTA head of vehicle regulation Geoff Williamson said potential buyers "need to be able to trust that vehicles entering New Zealand meet our standards and that the information used to certify them is accurate".” · exact text match
+
+Why: Official agency framing is prominent and unchallenged, supporting a modest pro-establishment score.
+",
+"
+❌ Low Credibility <—> High Credibility ✅
+Inspect evidence · 80% classification confidence
+
+Claim: The report is credible in its supplied form, with named agencies, specific figures, and direct quotations.
+
+“According to Operation Vehicle, the defendant was knowingly involved in the criminal scheme between August 2020 and January 2024, with imported vehicle odometers altered to make vehicles appear less travelled and more valuable.” · exact text match
+
+Why: Named investigation and specific period are visible credibility signals.
+" HT-AI didn't noticed the grammar mistake "travelled" that could make this claim less credible. The claim's latter part does the "Why"-part meanwhile " Why: " repeats 2 of 3 reasons from the claims, which did a more accurate job than  " Why: ". " “Customs acting investigations manager Nigel Barnes said the offending was a deliberate attempt to exploit New Zealand’s border and vehicle compliance systems.” " & " “NZTA head of vehicle regulation Geoff Williamson said potential buyers "need to be able to trust that vehicles entering New Zealand meet our standards and that the information used to certify them is accurate". " also had " named agencies" & "direct quotations ", which from the HT-AI's patterns would make quoting the named establishment credible same to " Why: Attribution to a named investigation and specific period supports a rational/factual classification. ", and " Why: Attribution to named agencies and detailed figures support a high-integrity classification. ", which sounds like a weak and too repetitive reasoning.,
+
+",
+"
+🪨 Low Intelligence <—> High Intelligence 🦉
+Inspect evidence · 70% classification confidence
+
+Claim: The report is information-dense, with precise quantities and clear procedural context.
+
+“Across the 174 imported vehicles, 48,674,800km were wiped from their recorded mileage, with individual reductions ranging from 60,000 to 840,000km.” · exact text match
+
+Why: Specific data and structured explanation support an above-average intelligence rating.
+" How does HT-AI measure intelligence, if known? It would be a refreshing, fitting change of pace if HeliumTrades.com offers an IQ-test maybe created by HT-AI, the HeliumTrades-Team, the HT-AI judging it live on webpage or else somehow. This bias-bar claims that it can measure intelligence, so how is intelligence defined and tested except the property of a stone in contrast to a owl, structure-ness and data-precision of a claim, which most neurotic, careful person would cite specific data, not just intelligent people, if not mistaken? https://emojiterra.com/owl/ : " sharp senses and ability to see in the dark ", https://emojiterra.com/rock/ : "something" (Binary-scale of needle-likeliness of the impressions's atoms that comes to the sense-reciever.) "that is heavy, strong, sturdy, or unbreakable" (Most of those qualities are associated against the needle-properties.), "loud and energetic sound" (Opposite of idle-laying, to perceiver sense-taking atoms. Non-entropy-like gravity. Antonym of night from owl's perspective. Obscurity from senses, Lack of needles.)
+Analysis Self-Critique
+" refers to HT-AI's analysis I suppose. " The supplied text is an aggregation with duplicated paragraphs and unrelated headlines; the analysis focuses on the main odometer-fraud report. " but all the texts were within context of the main odometer-fraud-report except arguably the "
+
+“Customs acting investigations manager Nigel Barnes said the offending was a deliberate attempt to exploit New Zealand’s border and vehicle compliance systems.” · exact text match
+
+“NZTA head of vehicle regulation Geoff Williamson said potential buyers "need to be able to trust that vehicles entering New Zealand meet our standards and that the information used to certify them is accurate".” · exact text match
+" which sounds like advertisements ignoring the report in particular, but even those statements are topically related to the main odometer-fraud-report.,  “NZTA head of vehicle regulation Geoff Williamson said potential buyers "need to be able to trust that vehicles entering New Zealand meet our standards and that the information used to certify them is accurate".  sounds more off. So arguably no " unrelated headlines " to a few that are barely related.
+
+Sincerely, Rejmer", “
 
 
 
